@@ -1,6 +1,6 @@
 name = "PCXFiles"
 uuid = "411fd99a-28e7-49b1-8433-4b90c1ef5e5e"
-version = "0.2.0"
+version = "0.2.1"
 authors = ["Michael Oldfield <magister_ludi_github@yahoo.com.au>"]
 
 [workspace]
@@ -15,4 +15,4 @@ FixedPointNumbers = "53c48c17-4a7d-5ca2-90c5-79b7896eea93"
 ColorTypes = "0.12"
 FileIO = "1.20.0"
 FixedPointNumbers = "0.8, 0.9"
-julia = "1.10"
+julia = "1.6"
